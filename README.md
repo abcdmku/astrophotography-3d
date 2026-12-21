@@ -4,6 +4,6 @@ An interactive 3D edition of Lewis Cafaro’s astrophotography book, presented i
 
 [Open the viewer](https://abcdmku.github.io/astrophotography-3d/)
 
-Drag to turn the book. Use the arrow keys or the navigation buttons to turn pages. Print proof and sRGB display the page art flat. Before, After, and Compare show the effect of the print adjustments on the photographs.
+Drag to turn the book. Use the arrow keys or the navigation buttons to turn pages. Print proof and sRGB display the page art flat. Before shows the original, After the previous print grade, and Adjusted the latest print grade. Compare puts Before beside After or Adjusted.
 
 GitHub Pages serves this static site from the root of the `main` branch. The viewer loads the 3,200-pixel page images as needed.
